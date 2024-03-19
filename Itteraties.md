@@ -13,7 +13,7 @@
 [Bekijk hier](https://github.com/TomDeeterink1/the-web-is-for-everyone-interactive-functionality)
 * Ook ben ik vandaag begonnen aan mijn wiki.
 
-## Dag 1: 19-3-2024
+## Dag 2: 19-3-2024
 **Belangrijke punten die ik vandaag gedaan heb**
 
 Vandaag heb ik me voornamelijk bezig gehouden met het maken van een favorieten carousel voor diverse items.
