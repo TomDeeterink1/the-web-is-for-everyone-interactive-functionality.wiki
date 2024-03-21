@@ -63,3 +63,40 @@ app.post('/detail/:id', function (request, response) {
 
 
 ```
+
+## Dag 2: 19-3-2024
+**Belangrijke punten die ik vandaag gedaan heb**
+
+Ik heb vandaag gewerkt aan een post functie voor de profiel overview page, hier kan de user zijn data zien.
+
+```ejs
+<div class="wrapper">
+    <section class="family-overview--intro">
+        <h1> Familie overzicht </h1>
+        <h3> Bekijk de overzichten van:</h3>
+        <div class="users">
+            <% items.forEach(item => { %>
+                <form action="/familyoverview/" method="POST">
+                    <input type="hidden" name="carousel" value="<%= item.id %>">
+                    <button type="submit"> <%= item.name %> </button>
+                </form>
+            <% }) %> 
+        </div>
+    </section>
+
+    <section class="stats">
+        <% if(selectedItem) { %>
+            <h2> <%= selectedItem.name %> </h2>
+            <p> <%= selectedItem.adress %> </p>
+            <p> <%= selectedItem.postal_code %> </p>
+            <p> <%= selectedItem.city %> </p>
+            <p> <%= selectedItem.phonenumber %> </p>
+            <p> <%= selectedItem.email %> </p>      
+        <% } else { %>
+            <p>Selecteer een persoon om details weer te geven.</p>
+        <% } %>
+    </section>
+</div>
+
+
+```
