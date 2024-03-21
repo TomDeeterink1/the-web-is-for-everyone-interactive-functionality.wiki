@@ -64,7 +64,7 @@ app.post('/detail/:id', function (request, response) {
 
 ```
 
-## Dag 2: 19-3-2024
+## Dag 3: 21-3-2024
 **Belangrijke punten die ik vandaag gedaan heb**
 
 Ik heb vandaag gewerkt aan een post functie voor de profiel overview page, hier kan de user zijn data zien.
